@@ -1,2 +1,2 @@
-Arduino uno por la telecommande
+Arduino uno pour la telecommande
 Arduino mega 2560 pour la voiture
